@@ -2,6 +2,8 @@
 
 Eleven modules for VCV Rack 2.x by **Javier Melgar (Animatek)**.
 
+https://github.com/NewNodeGames/UZZ-VCV-RACK_Android-port/releases
+
 ![Complete Animatek module collection](Manuals/animatekModules_all.png)
 
 - **UZZ** — Ultimate Ztep Zequencer: a 16-step sequencer with per-row shift, probability, accumulator, and flexible clock.
