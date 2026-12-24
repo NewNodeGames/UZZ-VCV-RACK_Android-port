@@ -1,0 +1,1 @@
+Module thumbnails for RackDroid
