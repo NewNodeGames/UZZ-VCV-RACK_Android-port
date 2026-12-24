@@ -2,6 +2,11 @@
 
 Eleven modules for VCV Rack 2.x by **Javier Melgar (Animatek)**.
 
+Unofficial Android (RackDroid) port of the Animatek modules by Javier Melgar.
+Original: https://github.com/animatek/UZZ-VCV-RACK
+Changes (December 2026): Android ARM64 build and module thumbnails added. Module code unchanged.
+License: GPL-3.0-or-later. Source: https://github.com/NewNodeGames/UZZ-VCV-RACK_Android-port
+
 https://github.com/NewNodeGames/UZZ-VCV-RACK_Android-port/releases
 
 ![Complete Animatek module collection](Manuals/animatekModules_all.png)
