@@ -98,6 +98,14 @@ jobs:
             grep -q -- "$expected" elf.txt || { echo "::error::$LIBRARY: missing $expected"; exit 1; }
           done
 
+          # RackDroid's module browser shows thumbs/<module slug>.webp and draws
+          # nothing itself, so a module without one has an empty tile.
+          mkdir "dist/$SLUG/thumbs"
+          for module in $(jq -r '.modules[].slug' plugin.json); do
+            cp "android/thumbs/$module.webp" "dist/$SLUG/thumbs/" \
+              || echo "::warning::$module has no thumbnail in android/thumbs"
+          done
+
           # A .rdmod is a plain zip with plugin.json at its top level.
           (cd "dist/$SLUG" && zip -qr "../$SLUG-$VERSION-android-arm64.rdmod" .)
 
